@@ -26,3 +26,10 @@ BNAN 430 Advancing in Excel & Tableau - Pt. 4 Card Growth Analysis (Wildcat Rewa
 Which group should receive the pilot mailing for the Wildcat Rewards credit card?
 Link: https://public.tableau.com/shared/M2GPQR82W?:display_count=n&:origin=viz_share_link
 Planned the color palette before building everything. I spent way too much time trying to match everything later on. 
+
+BNAN 430 12/8/2026 Brand Standard Application in Tableau
+Rebranded a public IMDb dashboard and built a brief for Priya Natarajan, Editorial Director: fund a non-english series and which languages first?
+Tableau workbook: https://public.tableau.com/views/BrandStandardApplication/ExploratoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link 
+
+One thing I'd change: I would install the font first instead of having to go back through and change them
+AI use: Claude helped me check the colors against the toolkit and verified data.
