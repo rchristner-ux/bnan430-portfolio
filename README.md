@@ -7,7 +7,7 @@
 
 I'm a Business Analytics student with a minor in Retailing & Consumer Science, graduating in May 2027. I turn messy business data into dashboards that answer one decision at a time, using Tableau, Excel and Power BI. I'm especially interested in analytics for retail, music and entertainment.
 
-[Tableau Public](https://public.tableau.com/app/profile/riley.christner) · [LinkedIn]([LinkedIn URL])
+[Tableau Public](https://public.tableau.com/app/profile/riley.christner) · [LinkedIn](linkedin.com/in/rileychristner)
 
 ## Featured Work
 
